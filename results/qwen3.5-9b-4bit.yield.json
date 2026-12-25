@@ -1,0 +1,279 @@
+{
+ "qwen3.5-9b-4bit": {
+  "divider-0": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-1": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-2": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-3": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-4": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-5": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-6": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-7": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-8": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-9": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-0": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-1": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-2": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-3": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-4": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-5": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-6": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-7": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-8": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-9": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-0": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-1": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-2": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-3": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-4": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-5": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-6": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-8": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-0": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-1": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-2": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-4": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-5": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-7": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-8": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-9": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-0": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-1": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-2": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-3": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-4": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-5": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-6": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-8": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-9": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "bandpass-0": {
+   "kind": "bandpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-0": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-1": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-2": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-4": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-8": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-9": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-2": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-7": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-9": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  }
+ }
+}

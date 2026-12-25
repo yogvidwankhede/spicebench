@@ -5,7 +5,8 @@ Only R, C, L and the provided op-amp are accepted, and each line is rebuilt from
 """
 import re
 
-NODE = r"[A-Za-z0-9_]+"
+NODE = r"[A-Za-z0-9_+\-]+"  # renamed before simulation, see render
+RESERVED = ("in", "out", "0", "gnd")
 VALUE = r"\d+(?:\.\d+)?(?:e[+-]?\d+)?(?:meg|[fpnumkg])?(?:ohms?|f|h)?"
 PASSIVE = re.compile(rf"^([RCL]\w*)\s+({NODE})\s+({NODE})\s+({VALUE})$", re.I)
 OPAMP = re.compile(rf"^(X\w*)\s+({NODE})\s+({NODE})\s+({NODE})\s+opamp$", re.I)
@@ -46,10 +47,17 @@ def parse(output):
 
 
 def render(parts):
+    """Lines for the simulator. Internal nodes get neutral names, so a node called `v-` is harmless."""
+    names = {}
+
+    def node(text):
+        key = text.lower()
+        return key if key in RESERVED else names.setdefault(key, f"n{len(names) + 1}")
+
     lines = []
     for p in parts:
         if p[0][0].upper() == "X":
-            lines.append(f"{p[0]} {p[1]} {p[2]} {p[3]} opamp")
+            lines.append(f"{p[0]} {node(p[1])} {node(p[2])} {node(p[3])} opamp")
         else:
-            lines.append(f"{p[0]} {p[1]} {p[2]} {value(p[3]):.9g}")
+            lines.append(f"{p[0]} {node(p[1])} {node(p[2])} {value(p[3]):.9g}")
     return lines

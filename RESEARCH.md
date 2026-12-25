@@ -1,7 +1,12 @@
 # Research guide
 
-How to extend spicebench, and questions it can answer next. Nothing below has been run unless it
-says so.
+How to extend spicebench, and questions it can answer next. What has been run so far is in
+[REPORT.md](REPORT.md); nothing under Open questions has been run.
+
+## Start here
+The 9B model failed mostly by running out of tokens (59 of 71 first answers), which also left the
+feedback condition with little to say. Copy `configs/qwen3.5-9b-4bit.json`, give it a new `name`, set
+`max_tokens` to 4000 and `split` to `dev`, and check truncation and runtime before a new test run.
 
 ## The loop
     config (configs/*.json)  ->  python -m spicebench.run  ->  results/<name>.json (every answer, verbatim)
@@ -17,10 +22,10 @@ A stopped run resumes from its output file when the config matches.
 | `name` | required | label, and the result file name |
 | `model`, `revision` | – | Hugging Face repo and commit, used by `scripts/reproduce.sh` |
 | `split` | `test` | `dev` for anything you iterate on |
-| `prompt` | `reasoning-v3` | a key of `PROMPTS` in `spicebench/prompts.py` |
+| `prompt` | `reasoning-v5` | a key of `PROMPTS` in `spicebench/prompts.py` |
 | `modes` | feedback, blind_retry | keys of `STRATEGIES` |
 | `attempts` | 3 | total tries per task |
-| `max_tokens` | 1500 | per answer |
+| `max_tokens` | 2000 | per answer |
 | `temperature`, `seed` | 0, 0 | sent to the server |
 | `thinking` | false | the model's native thinking mode |
 | `workers` | 1 | tasks in flight; batched serving may not be bit-identical to sequential |
@@ -42,7 +47,8 @@ Each needs a config and one command: `scripts/reproduce.sh configs/<file>.json`.
    pass/fail per criterion, or the measured response curve as a table. Compare with McNemar on the
    shared first attempt.
 2. **How many retries are worth it?** Set `attempts: 8`. Plot pass rate against attempt for each
-   strategy and check for repeated identical answers.
+   strategy and check for repeated identical answers. Going from 1 to 3 tries moved the 9B model from
+   29 to 55 passes.
 3. **Native thinking against a short written plan.** `thinking: true` with `max_tokens` of 4000 or
    more. Count tokens per solved task (`completion_tokens` is stored).
 4. **Where does capability start?** Run the same config over a size ladder of one model family, and at
@@ -65,3 +71,4 @@ Each needs a config and one command: `scripts/reproduce.sh configs/<file>.json`.
   including bad ones.
 - The 60 original tasks are frozen by a test. Append new families; do not edit old ones.
 - Report the interval, and the distinct-request score beside the task score.
+- `make figures` after changing a result listed in `spicebench/figure.py`; a test fails on a stale one.

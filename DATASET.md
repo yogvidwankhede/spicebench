@@ -52,7 +52,8 @@ because ngspice can run shell commands from a netlist.
 ## Component tolerance
 `spicebench/montecarlo.py` draws every resistor within ±1% and every capacitor and inductor within
 ±5% (uniform, independent, seeded), re-measures, and reports the share that still meets the spec.
-This is reported beside pass rate and does not change it.
+This is reported beside pass rate and does not change it. So far it has not separated designs: every
+passing design and its reference kept passing in all 100 copies.
 
 ## Limitations
 - Textbook circuits with ideal parts: the op-amp is a voltage-controlled source with gain 10⁶, with no

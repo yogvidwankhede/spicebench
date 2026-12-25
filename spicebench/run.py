@@ -15,8 +15,8 @@ from .check import check
 from .prompts import PROMPTS, STRATEGIES
 from .tasks import dev_set, generate
 
-DEFAULTS = {"name": None, "model": None, "revision": None, "split": "test", "prompt": "reasoning-v3",
-            "modes": ["feedback", "blind_retry"], "attempts": 3, "max_tokens": 1500, "temperature": 0,
+DEFAULTS = {"name": None, "model": None, "revision": None, "split": "test", "prompt": "reasoning-v5",
+            "modes": ["feedback", "blind_retry"], "attempts": 3, "max_tokens": 2000, "temperature": 0,
             "seed": 0, "workers": 1, "thinking": False}
 
 
@@ -42,7 +42,7 @@ def attempt(ask, task, messages):
     return turn
 
 
-def solve(ask, task, attempts, prompt="reasoning-v3", modes=("feedback", "blind_retry")):
+def solve(ask, task, attempts, prompt="reasoning-v5", modes=("feedback", "blind_retry")):
     """All strategies share the first attempt, so they differ only in what the model is told after it."""
     start = [{"role": "system", "content": PROMPTS[prompt]}, {"role": "user", "content": task.request}]
     first = attempt(ask, task, start)
