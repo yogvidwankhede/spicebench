@@ -1,0 +1,2528 @@
+{
+ "model": "qwen3-0.6b",
+ "attempts": 3,
+ "feedback": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 10k 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 10k 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  }
+ ],
+ "blind_retry": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 100n 10k,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 100n,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 100n 100n 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 10k 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k 10k,  \nC1 10k 10k 100n,  \nL1 10m 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 10k 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    },
+    {
+     "output": "R1 10k 10k,  \nC1 100n 100n,  \nL1 10m 10m,  \nX1 plus minus output opamp.",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2528 @@
+{
+ "model": "qwen3-0.6b",
+ "attempts": 3,
+ "feedback": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -2)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -47)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 21)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 21)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 5)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 5)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want 2)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 51)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  }
+ ],
+ "blind_retry": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -10)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -2)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want -47)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 21)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 21)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 21)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 5)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 5)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 5)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.98 (want 2)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 51)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 3)"
+    },
+    {
+     "output": "```",
+     "passed": false,
+     "message": "no component lines found"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 0.70 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 4.7k\nC1 a 0 22n\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  }
+ ]
+}

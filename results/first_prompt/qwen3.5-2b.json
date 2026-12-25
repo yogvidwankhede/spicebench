@@ -1,0 +1,2528 @@
+{
+ "model": "qwen3.5-2b",
+ "attempts": 3,
+ "feedback": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Warning: singular matrix:  check node l1#branch"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Warning: singular matrix:  check node l1#branch"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 out 0 100n\nL2 out 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 out 0 100n\nL2 out 0 10m\nR3 out 0 10k\nC3 out 0 100n\nL3 out 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 out 0 100n\nL2 out 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 out 0 100n\nL2 out 0 10m\nR3 out 0 10k\nC3 out 0 100n\nL3 out 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nR2 out 0 10k\nC2 in 0 100n\nL2 in 0 10m\nX1 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    },
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    },
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\n```",
+     "passed": false,
+     "message": "use exactly one op-amp"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nV1 in 0 DC 0\nX1 in out V1\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out V1'"
+    }
+   ]
+  }
+ ],
+ "blind_retry": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 10k\nR2 1 0 10k\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 10k'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    },
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    },
+    {
+     "output": "```spice\nR1 in 0 5000 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 5000 10k'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 1k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 1k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 1k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in 0 1k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 in 0 1k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want -47)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 in 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    },
+    {
+     "output": "```\nR1 in 0 1 1k\nR2 0 1 1k\nC1 in 0 1 100n\nL1 in 0 1 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R1 in 0 1 1k'"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in 0 10k\nR2 0 1 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in 0 out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1000000.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    },
+    {
+     "output": "```spice\nR1 in 0 10k\nC1 in 0 100n\nL1 in 0 10m\nX1 in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'X1 in out opamp'"
+    }
+   ]
+  }
+ ]
+}
