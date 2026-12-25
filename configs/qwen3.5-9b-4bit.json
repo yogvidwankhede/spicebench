@@ -1,0 +1,8 @@
+{
+  "name": "qwen3.5-9b-4bit",
+  "model": "mlx-community/Qwen3.5-9B-4bit",
+  "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+  "split": "test",
+  "prompt": "reasoning-v3",
+  "workers": 4
+}

@@ -1,0 +1,166 @@
+"""Summarise result files: pass rates with intervals, paired feedback comparison, failures and yield."""
+import argparse
+import json
+from math import comb, sqrt
+from pathlib import Path
+
+from .check import check
+from .montecarlo import circuit_yield
+from .tasks import dev_set, generate
+
+MODES = ("feedback", "blind_retry")
+
+
+def wilson(k, n, z=1.959964):
+    """95% Wilson score interval for k successes in n trials."""
+    if not n:
+        return 0.0, 0.0
+    p = k / n
+    centre = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return max(0.0, centre - half), min(1.0, centre + half)
+
+
+def mcnemar(only_a, only_b):
+    """Exact two-sided McNemar p-value from the two discordant counts."""
+    n = only_a + only_b
+    if not n:
+        return 1.0
+    return min(1.0, 2 * sum(comb(n, i) for i in range(min(only_a, only_b) + 1)) / 2 ** n)
+
+
+def category(turn):
+    message = turn["message"]
+    if turn.get("finish_reason") == "length":
+        return "ran out of tokens"
+    if message == "no component lines found" or message.startswith(("unsupported line", "two components", "more than")):
+        return "unreadable netlist"
+    if message.startswith("simulation"):
+        return "not connected / no output"
+    if message.startswith(("use ", "every resistor", "this circuit must", "a resistive")):
+        return "broke a design rule"
+    return "simulates but misses the spec"
+
+
+def rate(k, n):
+    low, high = wilson(k, n)
+    return f"{k}/{n} ({100 * k / n:.0f}%, {100 * low:.0f}–{100 * high:.0f})"
+
+
+def table(header, rows):
+    lines = ["| " + " | ".join(header) + " |", "|" + "---|" * len(header)]
+    return "\n".join(lines + ["| " + " | ".join(map(str, r)) + " |" for r in rows])
+
+
+def passed(rows, index=-1):
+    return sum(r["history"][index]["passed"] for r in rows)
+
+
+def overall(results):
+    rows = []
+    for d in results:
+        n = len(d["feedback"])
+        a = [r["history"][-1]["passed"] for r in d["feedback"]]
+        b = [r["history"][-1]["passed"] for r in d["blind_retry"]]
+        only_fb, only_blind = sum(x and not y for x, y in zip(a, b)), sum(y and not x for x, y in zip(a, b))
+        rows.append([d["model"], rate(passed(d["feedback"], 0), n), rate(sum(a), n), rate(sum(b), n),
+                     f"{only_fb} / {only_blind}", f"{mcnemar(only_fb, only_blind):.3g}"])
+    return table(["Model", "First try", "3 tries, feedback", "3 tries, blind", "Only feedback / only blind",
+                  "McNemar p"], rows)
+
+
+def distinct(results, tasks):
+    """The same rates counting each distinct request once: repeated requests are not independent samples."""
+    rows = []
+    for d in results:
+        seen = {}
+        for mode in MODES:
+            for r in d[mode]:
+                seen.setdefault((mode, tasks[d["model"]][r["task"]].request), r)
+        fb, blind = ([r for (m, _), r in seen.items() if m == mode] for mode in MODES)
+        rows.append([d["model"], rate(passed(fb, 0), len(fb)), rate(passed(fb), len(fb)),
+                     rate(passed(blind), len(blind))])
+    return table(["Model, distinct requests", "First try", "3 tries, feedback", "3 tries, blind"], rows)
+
+
+def by_family(d):
+    kinds = dict.fromkeys((r["tier"], r["kind"]) for r in d["feedback"])
+    rows = []
+    for tier, kind in sorted(kinds, key=lambda k: k[0]):
+        fb = [r for r in d["feedback"] if r["kind"] == kind]
+        blind = [r for r in d["blind_retry"] if r["kind"] == kind]
+        rows.append([tier, kind.replace("_", " "), f"{passed(fb, 0)}/{len(fb)}", f"{passed(fb)}/{len(fb)}",
+                     f"{passed(blind)}/{len(blind)}"])
+    return table(["Tier", "Family", "First try", "Feedback", "Blind"], rows)
+
+
+def failures(results):
+    names = ["simulates but misses the spec", "not connected / no output", "broke a design rule",
+             "unreadable netlist", "ran out of tokens"]
+    rows = []
+    for d in results:
+        turns = [r["history"][0] for r in d["feedback"] if not r["history"][0]["passed"]]
+        rows.append([d["model"], len(turns)] + [sum(category(t) == c for t in turns) for c in names])
+    return table(["Model", "Failed first tries"] + names, rows)
+
+
+def yields(d, tasks, samples):
+    """Monte Carlo yield of every design that passed with feedback, beside the reference's yield."""
+    out = {}
+    for row in d["feedback"]:
+        last = row["history"][-1]
+        if last["passed"]:
+            task = tasks[row["task"]]
+            out[row["task"]] = {"kind": row["kind"], "model": circuit_yield(task, last["output"], samples),
+                                "reference": circuit_yield(task, task.reference, samples)}
+    return out
+
+
+def yield_table(path, samples):
+    stored = json.loads(path.read_text())
+    rows = []
+    for model, per_task in stored.items():
+        if per_task:
+            n = len(per_task)
+            mean = {k: 100 * sum(v[k] for v in per_task.values()) / n for k in ("model", "reference")}
+            robust = sum(v["model"] >= 0.95 for v in per_task.values())
+            rows.append([model, n, f"{mean['model']:.1f}%", f"{mean['reference']:.1f}%", f"{robust}/{n}"])
+        else:
+            rows.append([model, 0, "–", "–", "–"])
+    return table(["Model", "Passing designs", "Mean yield", "Reference yield, same tasks",
+                  "Designs with yield ≥ 95%"], rows)
+
+
+def verify(d, tasks):
+    """Re-grade every stored answer and return the ones whose verdict no longer matches."""
+    return [(mode, row["task"]) for mode in MODES for row in d[mode] for turn in row["history"]
+            if check(tasks[row["task"]], turn["output"])[0] != turn["passed"]]
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("files", nargs="+")
+    p.add_argument("--verify", action="store_true", help="re-grade stored answers with the current grader")
+    p.add_argument("--yield-out", help="run the Monte Carlo analysis and write it to this file")
+    p.add_argument("--samples", type=int, default=100)
+    a = p.parse_args()
+    results = [json.loads(Path(f).read_text()) for f in a.files]
+    splits = {name: {t.id: t for t in make()} for name, make in (("test", generate), ("dev", dev_set))}
+    tasks = {d["model"]: splits[d.get("split", "test")] for d in results}
+    if a.verify:
+        bad = {f: verify(d, splits[d.get("split", "test")]) for f, d in zip(a.files, results)}
+        for name, mismatches in bad.items():
+            print(f"{name}: {len(mismatches)} verdicts differ {mismatches[:5] if mismatches else ''}".rstrip())
+        raise SystemExit(1 if any(bad.values()) else 0)
+    print(overall(results), distinct(results, tasks), failures(results), sep="\n\n")
+    for d in results:
+        print(f"\n### {d['model']}\n{by_family(d)}")
+    if a.yield_out:
+        out = Path(a.yield_out)
+        out.write_text(json.dumps({d["model"]: yields(d, tasks[d["model"]], a.samples) for d in results},
+                                  indent=1) + "\n")
+        print("\n" + yield_table(out, a.samples))
+
+
+if __name__ == "__main__":
+    main()

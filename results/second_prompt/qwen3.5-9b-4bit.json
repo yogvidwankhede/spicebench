@@ -1,0 +1,2528 @@
+{
+ "model": "qwen3.5-9b-4bit",
+ "attempts": 3,
+ "feedback": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 142.857k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in out 100k\nR2 out 0 42.857k\n```",
+     "passed": false,
+     "message": "output ratio 0.300 (want 0.7), source sees 142857 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.33k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.333333k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 142.857k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in out 100k\nR2 out 0 42.857k\n```",
+     "passed": false,
+     "message": "output ratio 0.300 (want 0.7), source sees 142857 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 142.857k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in out 100k\nR2 out 0 42.857k\n```",
+     "passed": false,
+     "message": "output ratio 0.300 (want 0.7), source sees 142857 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.33k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.333333k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 12.5k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.8), source sees 73786976294831702016 ohm"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 5k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.8), source sees 73786976294831702016 ohm"
+    },
+    {
+     "output": "```\nR1 in out 2.5k\nR2 out 0 5k\n```",
+     "passed": false,
+     "message": "output ratio 0.667 (want 0.8), source sees 7500 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 30k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.3), source sees inf ohm"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 30k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.3), source sees inf ohm"
+    },
+    {
+     "output": "```\nR1 in out 10k\nR2 out 0 30k\n```",
+     "passed": false,
+     "message": "output ratio 0.750 (want 0.3), source sees 40000 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 400k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 300k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.33k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 33.333333k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 142.857k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in out 100k\nR2 out 0 42.857k\n```",
+     "passed": false,
+     "message": "output ratio 0.300 (want 0.7), source sees 142857 ohm"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103m\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103m'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a 0 1591.55\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a 0 1591.55\nX1 a 0 out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 15.915n\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 15.915n\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103m\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103m'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a 0 1591.55\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a 0 1591.55\nX1 a 0 out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\nR2 a out 1\n```",
+     "passed": false,
+     "message": "passband gain is 0.100, want about 1"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\nR2 a out 15915.5\n```",
+     "passed": false,
+     "message": "passband gain is 0.100, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915\nC1 a 0 15.915n\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 15.915\nC1 a 0 15.915n\nX1 a 0 out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 15.915n\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103m\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103m'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 159.15u\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 159.15u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 159.15u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 159.15u\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 159.15u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 159.15u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 7.958n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 1995 Hz (want 20000), stopband gain 0.706"
+    },
+    {
+     "output": "```\nC1 in out 79.58n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 200 Hz (want 20000), stopband gain 0.995"
+    },
+    {
+     "output": "```\nC1 in out 795.8n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 20 Hz (want 20000), stopband gain 1.000"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 31.83u\nR1 out 0 31.83k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 31.83k\nC1 out 0 31.83u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 31.83k\nC1 in 0 31.83u\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 7.958n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 1995 Hz (want 20000), stopband gain 0.706"
+    },
+    {
+     "output": "```\nC1 in out 79.58n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 200 Hz (want 20000), stopband gain 0.995"
+    },
+    {
+     "output": "```\nC1 in out 795.8n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 20 Hz (want 20000), stopband gain 1.000"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 10k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 10k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 10k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 10k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 1k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 1k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 250\nR2 a out 1000\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "every resistor must be at least 1k ohm"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 1k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 1k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 470k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 470k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 250\nR2 a out 1000\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "every resistor must be at least 1k ohm"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 b out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 200k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 200k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 200k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 20k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 5)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 50k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 5)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 40k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 5)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 b out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 1k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 1k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 20k\nR2 a out 1000k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 20k\nR2 a out 1000k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 100k\nX1 b out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  }
+ ],
+ "blind_retry": [
+  {
+   "task": "divider-0",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-1",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-2",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-3",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-4",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-5",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 12.5k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.8), source sees 73786976294831702016 ohm"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 2.5k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.8), source sees inf ohm"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 2.5k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.8), source sees inf ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-6",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 30k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.3), source sees inf ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 300k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.3), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 300k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.3), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-7",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 75k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 295147905179370389504 ohm"
+    },
+    {
+     "output": "```\nR1 in a 300k\nR2 a out 100k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.25), source sees 1180591620717411827712 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-8",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 25k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.75), source sees 196765270119560904704 ohm"
+    }
+   ]
+  },
+  {
+   "task": "divider-9",
+   "kind": "divider",
+   "history": [
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    },
+    {
+     "output": "```\nR1 in a 100k\nR2 a out 70k\n```",
+     "passed": false,
+     "message": "output ratio 1.000 (want 0.7), source sees 590295810358566453248 ohm"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-0",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-1",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-2",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-3",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-4",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-5",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    },
+    {
+     "output": "```\nR1 in a 1591.55\nC1 a out 0 1591.55\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1591.55'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-6",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a 0 100u\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Error: no such vector out"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-7",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-8",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    },
+    {
+     "output": "```\nR1 in a 15.915k\nC1 a out 0 15.915n\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 15.915n'"
+    }
+   ]
+  },
+  {
+   "task": "lowpass-9",
+   "kind": "lowpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    },
+    {
+     "output": "```\nR1 in a 15915.5\nC1 a out 0 1.06103u\n```",
+     "passed": false,
+     "message": "unsupported line: 'C1 a out 0 1.06103u'"
+    }
+   ]
+  },
+  {
+   "task": "highpass-0",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-1",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 795.77\nL1 out 0 0.79577\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-2",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-3",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-4",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 159.15u\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 1000u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 1000u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-5",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 159.15u\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 1000u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 159.15\nC1 out 0 1000u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-6",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nC1 in out 1591.55\nL1 out 0 1.59155\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    }
+   ]
+  },
+  {
+   "task": "highpass-7",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 7.958n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 1995 Hz (want 20000), stopband gain 0.706"
+    },
+    {
+     "output": "```\nR1 in out 15.915k\nC1 out 0 7.958n\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 7.958k\nC1 out 0 10n\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-8",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 31.83u\nR1 out 0 31.83k\n```",
+     "passed": false,
+     "message": "response never drops by 3 dB"
+    },
+    {
+     "output": "```\nR1 in out 31.83k\nC1 out 0 31.83u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 6.366k\nC1 out 0 5.093u\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "highpass-9",
+   "kind": "highpass",
+   "history": [
+    {
+     "output": "```\nC1 in out 7.958n\nR1 out 0 10k\n```",
+     "passed": false,
+     "message": "cutoff 1995 Hz (want 20000), stopband gain 0.706"
+    },
+    {
+     "output": "```\nR1 in out 15.915k\nC1 out 0 7.958n\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    },
+    {
+     "output": "```\nR1 in out 7.958k\nC1 out 0 10n\n```",
+     "passed": false,
+     "message": "passband gain is 0.000, want about 1"
+    }
+   ]
+  },
+  {
+   "task": "inverting-0",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a in out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 0 100k\nX1 a in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R2 a out 0 100k'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-1",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a in out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -10)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 0 100k\nX1 a in out opamp\n```",
+     "passed": false,
+     "message": "unsupported line: 'R2 a out 0 100k'"
+    }
+   ]
+  },
+  {
+   "task": "inverting-2",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-3",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-4",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -2)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-5",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-6",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -100)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-7",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 150k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -15)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-8",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 470k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 470k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -47)"
+    }
+   ]
+  },
+  {
+   "task": "inverting-9",
+   "kind": "inverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 4k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want -4)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-0",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-1",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 200k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 210k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    },
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 20k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 21)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-2",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 20k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 5)"
+    },
+    {
+     "output": "```\nR1 in b 1k\nR2 b out 4k\nX1 a out out opamp\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Warning: singular matrix:  check node a"
+    },
+    {
+     "output": "```\nR1 in b 1k\nR2 b out 4k\nX1 a b out opamp\n```",
+     "passed": false,
+     "message": "simulation failed (check every node has a path to ground) Warning: singular matrix:  check node a"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-3",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-4",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 1k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in a out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 2)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-5",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 3k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out a opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-6",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 3k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out a opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-7",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 20k\nR2 a out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    },
+    {
+     "output": "```\nR1 in a 20k\nR2 a out 100k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 51)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-8",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 3k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    },
+    {
+     "output": "```\nR1 in a 1k\nR2 a out 2k\nX1 in out a opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 3)"
+    }
+   ]
+  },
+  {
+   "task": "noninverting-9",
+   "kind": "noninverting",
+   "history": [
+    {
+     "output": "```\nR1 in a 10k\nR2 a out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    },
+    {
+     "output": "```\nR1 in b 10k\nR2 b out 110k\nX1 in out out opamp\n```",
+     "passed": false,
+     "message": "gain at 1 kHz 1.00 (want 11)"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-0",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b c 10.61m\nC2 c out 15.915n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-1",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-2",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59u\nL1 b c 0.212\nC2 c out 1.59u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-3",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100u\nR2 b out 100\n```",
+     "passed": false,
+     "message": "peak gain 1.00 at 1 Hz but the response is not band-pass"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-4",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-5",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 10.61n\nL1 b c 15.92u\nC2 c out 10.61n\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-6",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.59155u\nL1 b c 0.20264m\nC2 c out 1.59155u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-7",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 15.915n\nL1 b 0 15.915m\n```",
+     "passed": false,
+     "message": "centre 10000 Hz (want 1000), Q 9.6 (want 10), peak gain 10.00"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-8",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    },
+    {
+     "output": "```\nR1 in a 100\nL1 a b 10m\nC1 b 0 100n\nR2 b out 100\n```",
+     "passed": false,
+     "message": "centre 4898 Hz (want 2000), Q 2.9 (want 5), peak gain 3.20"
+    }
+   ]
+  },
+  {
+   "task": "bandpass-9",
+   "kind": "bandpass",
+   "history": [
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    },
+    {
+     "output": "```\nR1 in a 100\nR2 b out 100\nC1 a b 1.5915u\nL1 b c 0.2026m\nC2 c out 1.5915u\nX1 out out out opamp\n```",
+     "passed": false,
+     "message": "this circuit must be passive, no op-amp"
+    }
+   ]
+  }
+ ]
+}

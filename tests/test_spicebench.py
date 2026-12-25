@@ -1,9 +1,17 @@
+import hashlib
+import random
 import shutil
 import unittest
+from pathlib import Path
 
 from spicebench.check import check
+from spicebench.export import SPLITS, dumps
+from spicebench.montecarlo import circuit_yield, perturb
 from spicebench.netlist import NetlistError, parse, value
-from spicebench.tasks import generate
+from spicebench.report import category, mcnemar, wilson
+from spicebench.prompts import PROMPTS
+from spicebench.run import load_config, solve
+from spicebench.tasks import dev_set, generate
 
 HAS_SPICE = shutil.which("ngspice") is not None
 
@@ -41,6 +49,105 @@ class Simulation(unittest.TestCase):
         passed, message = check(generate(1)[0], "R1 in a 1k\nC1 b out 1n")
         self.assertFalse(passed)
         self.assertTrue(message)
+
+
+class Dataset(unittest.TestCase):
+    def test_dev_and_test_share_no_request(self):
+        self.assertFalse({t.request for t in generate()} & {t.request for t in dev_set()})
+
+    def test_original_sixty_tasks_are_frozen(self):
+        text = "".join(t.id + t.request + t.reference for t in generate()[:60])
+        self.assertEqual(hashlib.sha256(text.encode()).hexdigest()[:16], "fc12b5a0a5bfb1bc")
+
+    def test_committed_files_match_the_generator(self):
+        for split, make in SPLITS.items():
+            self.assertEqual(Path(f"data/{split}.jsonl").read_text(), dumps(make()), split)
+
+
+class Harness(unittest.TestCase):
+    def test_prompt_contains_no_copyable_netlist(self):
+        with self.assertRaises(NetlistError):
+            parse(PROMPTS["reasoning-v3"])
+
+    def test_retry_modes_share_the_first_attempt(self):
+        seen = []
+
+        def ask(messages):
+            seen.append(messages[-1]["content"])
+            return {"output": "no idea", "finish_reason": "stop"}
+
+        histories = solve(ask, generate(1)[0], 3)
+        self.assertEqual(len(seen), 5)
+        self.assertIs(histories["feedback"][0], histories["blind_retry"][0])
+        self.assertIn("no component lines", seen[1])
+        self.assertNotIn("no component lines", seen[3])
+
+
+class Configs(unittest.TestCase):
+    def test_every_committed_config_loads(self):
+        files = list(Path("configs").glob("*.json"))
+        self.assertTrue(files)
+        for path in files:
+            config = load_config(path, {})
+            self.assertIn(config["prompt"], PROMPTS, path)
+
+
+class Statistics(unittest.TestCase):
+    def test_intervals_and_paired_test(self):
+        low, high = wilson(0, 60)
+        self.assertEqual(low, 0)
+        self.assertAlmostEqual(high, 0.060, places=3)
+        self.assertEqual(mcnemar(0, 0), 1.0)
+        self.assertAlmostEqual(mcnemar(6, 0), 0.03125)
+
+    def test_truncation_is_its_own_failure(self):
+        self.assertEqual(category({"message": "no component lines found", "finish_reason": "length"}),
+                         "ran out of tokens")
+
+    def test_perturbed_values_stay_within_tolerance_and_repeat(self):
+        parts = parse("R1 in out 1k\nC1 out 0 100n")
+        a = perturb(parts, random.Random(1))
+        self.assertEqual(a, perturb(parts, random.Random(1)))
+        self.assertLessEqual(abs(value(a[0][3]) / 1e3 - 1), 0.01)
+        self.assertLessEqual(abs(value(a[1][3]) / 1e-7 - 1), 0.05)
+
+
+@unittest.skipUnless(HAS_SPICE, "ngspice not installed")
+class Grading(unittest.TestCase):
+    def task(self, kind, split=generate):
+        return next(t for t in split() if t.kind == kind)
+
+    def test_every_dev_reference_passes(self):
+        for task in dev_set():
+            passed, message = check(task, task.reference)
+            self.assertTrue(passed, f"{task.id}: {message}")
+
+    def test_capacitor_is_not_a_resistive_divider(self):
+        task = self.task("divider")
+        self.assertFalse(check(task, task.reference + "\nC1 out 0 1u")[0])
+
+    def test_first_order_filter_is_not_butterworth(self):
+        task = self.task("butterworth")
+        c = 1 / (2 * 3.141592653589793 * task.target["f"] * 10_000)
+        passed, message = check(task, f"R1 in out 10k\nC1 out 0 {c:.6g}")
+        self.assertFalse(passed, message)
+
+    def test_passive_lcr_butterworth_is_accepted(self):
+        task = self.task("butterworth")
+        w, r = 2 * 3.141592653589793 * task.target["f"], 1000
+        passed, message = check(task, f"L1 in out {2 ** 0.5 * r / w:.6g}\nC1 out 0 {1 / (2 ** 0.5 * r * w):.6g}\n"
+                                      f"R1 out 0 {r}")
+        self.assertTrue(passed, message)
+
+    def test_loaded_divider_needs_the_load_accounted_for(self):
+        task = self.task("loaded_divider")
+        ratio = task.target["ratio"]
+        passed, _ = check(task, f"R1 in out {10_000 * (1 - ratio):.6g}\nR2 out 0 {10_000 * ratio:.6g}")
+        self.assertFalse(passed)
+
+    def test_yield_ignores_design_rules_on_drawn_values(self):
+        task = self.task("noninverting")
+        self.assertEqual(circuit_yield(task, task.reference, samples=20), 1.0)
 
 
 if __name__ == "__main__":
