@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" font-family="system-ui, sans-serif" role="img">
+<title>Test split, prompt reasoning-v5</title>
+<rect width="760" height="298" fill="#ffffff"/>
+<text x="16.0" y="24.0" text-anchor="start" font-size="15" fill="#191919">Test split, prompt reasoning-v5</text>
+<rect x="16" y="38" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="31.0" y="47.0" text-anchor="start" font-size="12" fill="#666666">First try</text>
+<rect x="110.4" y="38" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="125.4" y="47.0" text-anchor="start" font-size="12" fill="#666666">3 tries, simulator feedback</text>
+<rect x="323.6" y="38" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="338.6" y="47.0" text-anchor="start" font-size="12" fill="#666666">3 tries, blind retry</text>
+<line x1="190.0" y1="64" x2="190.0" y2="256" stroke="#e5e5e5"/>
+<text x="190.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">0%</text>
+<line x1="307.5" y1="64" x2="307.5" y2="256" stroke="#e5e5e5"/>
+<text x="307.5" y="274.0" text-anchor="middle" font-size="11" fill="#666666">25%</text>
+<line x1="425.0" y1="64" x2="425.0" y2="256" stroke="#e5e5e5"/>
+<text x="425.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">50%</text>
+<line x1="542.5" y1="64" x2="542.5" y2="256" stroke="#e5e5e5"/>
+<text x="542.5" y="274.0" text-anchor="middle" font-size="11" fill="#666666">75%</text>
+<line x1="660.0" y1="64" x2="660.0" y2="256" stroke="#e5e5e5"/>
+<text x="660.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">100%</text>
+<text x="180.0" y="92.0" text-anchor="end" font-size="12" fill="#191919">Qwen3.5-9B 4-bit</text>
+<text x="180.0" y="108.0" text-anchor="end" font-size="11" fill="#666666">100 tasks</text>
+<rect x="190" y="70" width="136.3" height="14" fill="#257de0"/>
+<path d="M288.8 77.0H371.1M288.8 74.0v6M371.1 74.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="377.1" y="81.0" text-anchor="start" font-size="11" fill="#666666">29% (29/100)</text>
+<rect x="190" y="86" width="258.5" height="14" fill="#f47230"/>
+<path d="M402.6 93.0H492.6M402.6 90.0v6M492.6 90.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="498.6" y="97.0" text-anchor="start" font-size="11" fill="#666666">55% (55/100)</text>
+<rect x="190" y="102" width="249.1" height="14" fill="#00b894"/>
+<path d="M393.5 109.0H483.7M393.5 106.0v6M483.7 106.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="489.7" y="113.0" text-anchor="start" font-size="11" fill="#666666">53% (53/100)</text>
+<text x="180.0" y="158.0" text-anchor="end" font-size="12" fill="#191919">Qwen3.5-0.8B 4-bit</text>
+<text x="180.0" y="174.0" text-anchor="end" font-size="11" fill="#666666">100 tasks</text>
+<path d="M190.0 143.0H207.4M190.0 140.0v6M207.4 140.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="147.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+<path d="M190.0 159.0H207.4M190.0 156.0v6M207.4 156.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="163.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+<path d="M190.0 175.0H207.4M190.0 172.0v6M207.4 172.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="179.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+<text x="180.0" y="224.0" text-anchor="end" font-size="12" fill="#191919">Qwen3-0.6B 4-bit</text>
+<text x="180.0" y="240.0" text-anchor="end" font-size="11" fill="#666666">100 tasks</text>
+<path d="M190.0 209.0H207.4M190.0 206.0v6M207.4 206.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="213.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+<path d="M190.0 225.0H207.4M190.0 222.0v6M207.4 222.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="229.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+<path d="M190.0 241.0H207.4M190.0 238.0v6M207.4 238.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="213.4" y="245.0" text-anchor="start" font-size="11" fill="#666666">0% (0/100)</text>
+</svg>

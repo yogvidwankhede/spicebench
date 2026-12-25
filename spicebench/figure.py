@@ -1,5 +1,6 @@
 """Draw pass rates from result files as an SVG: grouped bars with 95% Wilson intervals.
 
+python -m spicebench.figure            # rebuild the committed figures listed in FIGURES
 python -m spicebench.figure out.svg "Title" "label=results/a.json" "label=results/b.json"
 """
 import json
@@ -12,6 +13,16 @@ from .report import passed, wilson
 SERIES = (("First try", "#257de0", "feedback", 0),
           ("3 tries, simulator feedback", "#f47230", "feedback", -1),
           ("3 tries, blind retry", "#00b894", "blind_retry", -1))
+FIGURES = {
+    "figures/test.svg": ("Test split, prompt reasoning-v5", [
+        ("Qwen3.5-9B 4-bit", "results/qwen3.5-9b-4bit.json"),
+        ("Qwen3.5-0.8B 4-bit", "results/qwen3.5-0.8b-4bit.json"),
+        ("Qwen3-0.6B 4-bit", "results/qwen3-0.6b-4bit.json")]),
+    "figures/dev.svg": ("Dev split: prompt revisions, Qwen3.5-9B 4-bit", [
+        ("v3, 1500 tokens", "results/dev/prompt_v3.json"),
+        ("v4, 1500 tokens", "results/dev/prompt_v4.json"),
+        ("v5, 2000 tokens", "results/dev/prompt_v5.json")]),
+}
 LEFT, WIDTH, PLOT, BAR, GAP = 190, 760, 470, 14, 2
 GROUP = len(SERIES) * (BAR + GAP) + 18
 
@@ -62,9 +73,15 @@ def svg(title, groups):
 
 
 def main():
-    path, title, *specs = sys.argv[1:]
-    groups = [(label, json.loads(Path(f).read_text())) for label, f in (s.split("=", 1) for s in specs)]
-    Path(path).write_text(svg(title, groups))
+    if sys.argv[1:]:
+        path, title, *specs = sys.argv[1:]
+        wanted = {path: (title, [spec.split("=", 1) for spec in specs])}
+    else:
+        wanted = FIGURES
+    for path, (title, specs) in wanted.items():
+        groups = [(label, json.loads(Path(f).read_text())) for label, f in specs]
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        Path(path).write_text(svg(title, groups))
 
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
 import hashlib
+import json
 import random
 import shutil
 import unittest
@@ -7,10 +8,10 @@ from xml.etree import ElementTree
 
 from spicebench.check import check
 from spicebench.export import SPLITS, dumps
-from spicebench.figure import svg
+from spicebench.figure import FIGURES, svg
 from spicebench.montecarlo import circuit_yield, perturb
 from spicebench.netlist import NetlistError, parse, render, value
-from spicebench.report import category, mcnemar, wilson
+from spicebench.report import category, lenient, mcnemar, wilson
 from spicebench.prompts import PROMPTS
 from spicebench.run import load_config, solve
 from spicebench.tasks import dev_set, generate
@@ -100,6 +101,15 @@ class Configs(unittest.TestCase):
 
 
 class Statistics(unittest.TestCase):
+    def test_committed_figures_match_the_results(self):
+        for path, (title, specs) in FIGURES.items():
+            groups = [(label, json.loads(Path(f).read_text())) for label, f in specs]
+            self.assertEqual(Path(path).read_text(), svg(title, groups), path)
+
+    def test_lenient_parsing_only_forgives_format(self):
+        self.assertEqual(parse(lenient("R R1 in out 1.5 k\nX X1 0 n out opamp")),
+                         parse("R1 in out 1.5k\nX1 0 n out opamp"))
+
     def test_figure_labels_match_the_results(self):
         rows = [{"history": [{"passed": False}, {"passed": True}]}, {"history": [{"passed": False}]}]
         picture = svg("t", [("a<b", {"feedback": rows, "blind_retry": rows})])

@@ -1,6 +1,7 @@
 """Summarise result files: pass rates with intervals, paired feedback comparison, failures and yield."""
 import argparse
 import json
+import re
 from math import comb, sqrt
 from pathlib import Path
 
@@ -105,6 +106,43 @@ def failures(results):
     return table(["Model", "Failed first tries"] + names, rows)
 
 
+def after_first_failure(results):
+    """Retry outcomes split by whether the failed first answer was cut off. Exploratory, not preregistered."""
+    rows = []
+    for d in results:
+        for label, cut in (("ran out of tokens", True), ("complete but wrong", False)):
+            counts = []
+            for mode in MODES:
+                failed = [r for r in d[mode] if not r["history"][0]["passed"]
+                          and (r["history"][0].get("finish_reason") == "length") == cut]
+                counts.append(f"{passed(failed)}/{len(failed)}")
+            rows.append([d["model"], label] + counts)
+    return table(["Model", "First answer", "Solved later, feedback", "Solved later, blind"], rows)
+
+
+def lenient(output):
+    """Forgive two common format slips: a type letter before the name, and a space before the suffix."""
+    output = re.sub(r"(?m)^(\s*)(?:[-*]\s+)?[RCLX]\s+(?=[RCLX]\w*\s)", r"\1", output)
+    return re.sub(r"(?m)(\d)[ \t]+(meg|[fpnumk])$", r"\1\2", output)
+
+
+def sensitivity(results, tasks):
+    """What a more forgiving parser would change. Scores elsewhere use the strict one.
+
+    Retry counts are lower bounds: with a pass recognised earlier, later turns would not have happened.
+    """
+    rows = []
+    for d in results:
+        def ok(row, turn):
+            return turn["passed"] or check(tasks[d["model"]][row["task"]], lenient(turn["output"]))[0]
+
+        first = sum(ok(r, r["history"][0]) for r in d["feedback"])
+        final = [sum(any(ok(r, t) for t in r["history"]) for r in d[mode]) for mode in MODES]
+        rows.append([d["model"], f"{passed(d['feedback'], 0)} → {first}"]
+                    + [f"{passed(d[mode])} → {n}" for mode, n in zip(MODES, final)])
+    return table(["Model, passes strict → lenient", "First try", "3 tries, feedback", "3 tries, blind"], rows)
+
+
 def yields(d, tasks, samples):
     """Monte Carlo yield of every design that passed with feedback, beside the reference's yield."""
     out = {}
@@ -175,7 +213,8 @@ def main():
         for name, mismatches in bad.items():
             print(f"{name}: {len(mismatches)} verdicts differ {mismatches[:5] if mismatches else ''}".rstrip())
         raise SystemExit(1 if any(bad.values()) else 0)
-    print(overall(results), distinct(results, tasks), failures(results), sep="\n\n")
+    print(overall(results), distinct(results, tasks), failures(results), after_first_failure(results),
+          sensitivity(results, tasks), sep="\n\n")
     for d in results:
         print(f"\n### {d['model']}\n{by_family(d)}")
     if a.yield_out:

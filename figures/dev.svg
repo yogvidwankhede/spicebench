@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" font-family="system-ui, sans-serif" role="img">
+<title>Dev split: prompt revisions, Qwen3.5-9B 4-bit</title>
+<rect width="760" height="298" fill="#ffffff"/>
+<text x="16.0" y="24.0" text-anchor="start" font-size="15" fill="#191919">Dev split: prompt revisions, Qwen3.5-9B 4-bit</text>
+<rect x="16" y="38" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="31.0" y="47.0" text-anchor="start" font-size="12" fill="#666666">First try</text>
+<rect x="110.4" y="38" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="125.4" y="47.0" text-anchor="start" font-size="12" fill="#666666">3 tries, simulator feedback</text>
+<rect x="323.6" y="38" width="10" height="10" rx="2" fill="#00b894"/>
+<text x="338.6" y="47.0" text-anchor="start" font-size="12" fill="#666666">3 tries, blind retry</text>
+<line x1="190.0" y1="64" x2="190.0" y2="256" stroke="#e5e5e5"/>
+<text x="190.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">0%</text>
+<line x1="307.5" y1="64" x2="307.5" y2="256" stroke="#e5e5e5"/>
+<text x="307.5" y="274.0" text-anchor="middle" font-size="11" fill="#666666">25%</text>
+<line x1="425.0" y1="64" x2="425.0" y2="256" stroke="#e5e5e5"/>
+<text x="425.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">50%</text>
+<line x1="542.5" y1="64" x2="542.5" y2="256" stroke="#e5e5e5"/>
+<text x="542.5" y="274.0" text-anchor="middle" font-size="11" fill="#666666">75%</text>
+<line x1="660.0" y1="64" x2="660.0" y2="256" stroke="#e5e5e5"/>
+<text x="660.0" y="274.0" text-anchor="middle" font-size="11" fill="#666666">100%</text>
+<text x="180.0" y="92.0" text-anchor="end" font-size="12" fill="#191919">v3, 1500 tokens</text>
+<text x="180.0" y="108.0" text-anchor="end" font-size="11" fill="#666666">30 tasks</text>
+<rect x="190" y="70" width="141.0" height="14" fill="#257de0"/>
+<path d="M268.3 77.0H415.0M268.3 74.0v6M415.0 74.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="421.0" y="81.0" text-anchor="start" font-size="11" fill="#666666">30% (9/30)</text>
+<rect x="190" y="86" width="250.7" height="14" fill="#f47230"/>
+<path d="M359.9 93.0H517.9M359.9 90.0v6M517.9 90.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="523.9" y="97.0" text-anchor="start" font-size="11" fill="#666666">53% (16/30)</text>
+<rect x="190" y="102" width="172.3" height="14" fill="#00b894"/>
+<path d="M292.8 109.0H446.1M292.8 106.0v6M446.1 106.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="452.1" y="113.0" text-anchor="start" font-size="11" fill="#666666">37% (11/30)</text>
+<text x="180.0" y="158.0" text-anchor="end" font-size="12" fill="#191919">v4, 1500 tokens</text>
+<text x="180.0" y="174.0" text-anchor="end" font-size="11" fill="#666666">30 tasks</text>
+<rect x="190" y="136" width="15.7" height="14" fill="#257de0"/>
+<path d="M192.8 143.0H268.4M192.8 140.0v6M268.4 140.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="274.4" y="147.0" text-anchor="start" font-size="11" fill="#666666">3% (1/30)</text>
+<rect x="190" y="152" width="219.3" height="14" fill="#f47230"/>
+<path d="M332.1 159.0H490.1M332.1 156.0v6M490.1 156.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="496.1" y="163.0" text-anchor="start" font-size="11" fill="#666666">47% (14/30)</text>
+<rect x="190" y="168" width="188.0" height="14" fill="#00b894"/>
+<path d="M305.6 175.0H461.1M305.6 172.0v6M461.1 172.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="467.1" y="179.0" text-anchor="start" font-size="11" fill="#666666">40% (12/30)</text>
+<text x="180.0" y="224.0" text-anchor="end" font-size="12" fill="#191919">v5, 2000 tokens</text>
+<text x="180.0" y="240.0" text-anchor="end" font-size="11" fill="#666666">30 tasks</text>
+<rect x="190" y="202" width="219.3" height="14" fill="#257de0"/>
+<path d="M332.1 209.0H490.1M332.1 206.0v6M490.1 206.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="496.1" y="213.0" text-anchor="start" font-size="11" fill="#666666">47% (14/30)</text>
+<rect x="190" y="218" width="313.3" height="14" fill="#f47230"/>
+<path d="M419.3 225.0H569.6M419.3 222.0v6M569.6 222.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="575.6" y="229.0" text-anchor="start" font-size="11" fill="#666666">67% (20/30)</text>
+<rect x="190" y="234" width="297.7" height="14" fill="#00b894"/>
+<path d="M403.9 241.0H557.2M403.9 238.0v6M557.2 238.0v6" stroke="#191919" stroke-width="1" fill="none"/>
+<text x="563.2" y="245.0" text-anchor="start" font-size="11" fill="#666666">63% (19/30)</text>
+</svg>
