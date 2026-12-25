@@ -11,9 +11,10 @@ E1 out 0 inp inn 1e6
 .ends
 V1 in 0 AC 1
 {parts}
+{load}
 .control
 set numdgt=12
-ac dec 200 1 10meg
+ac dec 500 1 10meg
 wrdata ac.dat v(out) i(v1)
 quit
 .endc
@@ -21,9 +22,11 @@ quit
 """
 
 
-def sweep(parts):
+def sweep(parts, load=0.0):
     with tempfile.TemporaryDirectory() as tmp:
-        Path(tmp, "deck.cir").write_text(DECK.format(parts="\n".join(render(parts))))
+        Path(tmp, "deck.cir").write_text(DECK.format(parts="\n".join(render(parts)),
+                                                    # "#" cannot appear in a parsed name, so the load never clashes
+                                                    load=f"R#load out 0 {load:.9g}" if load else ""))
         try:
             run = subprocess.run(["ngspice", "-b", "deck.cir"], cwd=tmp, capture_output=True, text=True, timeout=20)
         except subprocess.TimeoutExpired:
