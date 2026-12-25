@@ -3,11 +3,13 @@ import random
 import shutil
 import unittest
 from pathlib import Path
+from xml.etree import ElementTree
 
 from spicebench.check import check
 from spicebench.export import SPLITS, dumps
+from spicebench.figure import svg
 from spicebench.montecarlo import circuit_yield, perturb
-from spicebench.netlist import NetlistError, parse, value
+from spicebench.netlist import NetlistError, parse, render, value
 from spicebench.report import category, mcnemar, wilson
 from spicebench.prompts import PROMPTS
 from spicebench.run import load_config, solve
@@ -28,6 +30,10 @@ class Netlist(unittest.TestCase):
                     "```\nB1 out 0 V=1\n```", "```\nE1 out 0 in 0 10\n```"):
             with self.assertRaises(NetlistError):
                 parse(bad)
+
+    def test_internal_nodes_are_renamed(self):
+        lines = render(parse("```\nR1 in v- 1k\nR2 v- OUT 2k\nX1 0 v- out opamp\n```"))
+        self.assertEqual(lines, ["R1 in n1 1000", "R2 n1 out 2000", "X1 0 n1 out opamp"])
 
     def test_prose_without_code_block(self):
         self.assertEqual(len(parse("Use:\nR1 in out 1k\nR2 out 0 1k\nDone.")), 2)
@@ -66,8 +72,9 @@ class Dataset(unittest.TestCase):
 
 class Harness(unittest.TestCase):
     def test_prompt_contains_no_copyable_netlist(self):
-        with self.assertRaises(NetlistError):
-            parse(PROMPTS["reasoning-v3"])
+        for name in ("reasoning-v3", "reasoning-v4", "reasoning-v5"):
+            with self.assertRaises(NetlistError, msg=name):
+                parse(PROMPTS[name])
 
     def test_retry_modes_share_the_first_attempt(self):
         seen = []
@@ -93,6 +100,13 @@ class Configs(unittest.TestCase):
 
 
 class Statistics(unittest.TestCase):
+    def test_figure_labels_match_the_results(self):
+        rows = [{"history": [{"passed": False}, {"passed": True}]}, {"history": [{"passed": False}]}]
+        picture = svg("t", [("a<b", {"feedback": rows, "blind_retry": rows})])
+        ElementTree.fromstring(picture)
+        self.assertIn("0% (0/2)", picture)
+        self.assertEqual(picture.count("50% (1/2)"), 2)
+
     def test_intervals_and_paired_test(self):
         low, high = wilson(0, 60)
         self.assertEqual(low, 0)

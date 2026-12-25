@@ -3,6 +3,7 @@
   "model": "mlx-community/Qwen3-0.6B-4bit",
   "revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
   "split": "test",
-  "prompt": "reasoning-v3",
+  "prompt": "reasoning-v5",
+  "max_tokens": 2000,
   "workers": 4
 }

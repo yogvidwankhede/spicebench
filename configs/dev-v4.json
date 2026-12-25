@@ -1,0 +1,9 @@
+{
+  "name": "qwen3.5-9b-4bit-dev-v4",
+  "model": "mlx-community/Qwen3.5-9B-4bit",
+  "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+  "split": "dev",
+  "prompt": "reasoning-v4",
+  "workers": 4,
+  "max_tokens": 1500
+}

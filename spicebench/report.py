@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .check import check
 from .montecarlo import circuit_yield
+from .run import save
 from .tasks import dev_set, generate
 
 MODES = ("feedback", "blind_retry")
@@ -137,16 +138,38 @@ def verify(d, tasks):
             if check(tasks[row["task"]], turn["output"])[0] != turn["passed"]]
 
 
+def regrade(d, tasks, note):
+    """Apply the current grader to stored answers after a grader fix.
+
+    A history ends at its first pass; turns the model took after that are kept under `after_pass`.
+    """
+    for mode in MODES:
+        for row in d[mode]:
+            history = row["history"] + row.pop("after_pass", [])
+            for turn in history:
+                turn["passed"], turn["message"] = check(tasks[row["task"]], turn["output"])
+            end = next((i + 1 for i, t in enumerate(history) if t["passed"]), len(history))
+            row["history"] = history[:end]
+            if history[end:]:
+                row["after_pass"] = history[end:]
+    d.setdefault("regraded", []).append(note)
+    return d
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("files", nargs="+")
     p.add_argument("--verify", action="store_true", help="re-grade stored answers with the current grader")
+    p.add_argument("--regrade", metavar="REASON", help="rewrite the files' verdicts with the current grader")
     p.add_argument("--yield-out", help="run the Monte Carlo analysis and write it to this file")
     p.add_argument("--samples", type=int, default=100)
     a = p.parse_args()
     results = [json.loads(Path(f).read_text()) for f in a.files]
     splits = {name: {t.id: t for t in make()} for name, make in (("test", generate), ("dev", dev_set))}
     tasks = {d["model"]: splits[d.get("split", "test")] for d in results}
+    if a.regrade:
+        for f, d in zip(a.files, results):
+            save(f, regrade(d, splits[d.get("split", "test")], a.regrade))
     if a.verify:
         bad = {f: verify(d, splits[d.get("split", "test")]) for f, d in zip(a.files, results)}
         for name, mismatches in bad.items():
