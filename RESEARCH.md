@@ -4,9 +4,9 @@ How to extend spicebench, and questions it can answer next. What has been run so
 [REPORT.md](REPORT.md); nothing under Open questions has been run.
 
 ## Start here
-The 9B model failed mostly by running out of tokens (59 of 71 first answers), which also left the
-feedback condition with little to say. Copy `configs/qwen3.5-9b-4bit.json`, give it a new `name`, set
-`max_tokens` to 4000 and `split` to `dev`, and check truncation and runtime before a new test run.
+The 9B model fails mostly by running out of tokens (59 of 71 first answers at 2000 tokens, 46 of 55 at
+4000), which leaves the feedback condition with little to say. On the dev split, find a prompt or
+budget under which most answers finish, then preregister a new comparison on confirm tasks 101 onward.
 
 ## The loop
     config (configs/*.json)  ->  python -m spicebench.run  ->  results/<name>.json (every answer, verbatim)
