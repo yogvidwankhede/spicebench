@@ -30,6 +30,15 @@ until curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; do
     sleep 2
 done
 
-"$PYTHON" -m spicebench.run "$config" --url "http://127.0.0.1:$PORT" --out "$out" ${LIMIT:+--limit "$LIMIT"}
+if ! "$PYTHON" -m spicebench.run "$config" --url "http://127.0.0.1:$PORT" --out "$out" ${LIMIT:+--limit "$LIMIT"}; then
+    sleep 2
+    if ! kill -0 $server 2>/dev/null; then
+        status=0
+        wait $server || status=$?
+        echo "model server exited with status $status; last lines of its log:" >&2
+        tail -5 "$log" >&2
+    fi
+    exit 1
+fi
 "$PYTHON" -m spicebench.report "$out" --verify
 "$PYTHON" -m spicebench.report "$out" --yield-out "${out%.json}.yield.json"

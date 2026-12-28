@@ -23,7 +23,7 @@ share of tasks than asking it to try again without that information. H0: the two
 | Model (primary) | `mlx-community/Qwen3.5-9B-4bit`, pinned revision in `configs/confirm-9b.json` |
 | Prompt | `reasoning-v5`, unchanged since it was frozen for the test run |
 | Conditions | `feedback` and `blind_retry`, up to 3 attempts, sharing the first answer |
-| Sampling | temperature 0, seed 0, thinking off, 8 concurrent requests |
+| Sampling | temperature 0, seed 0, thinking off, 8 concurrent requests (see Amendments) |
 | Token budget | 4,000 per answer |
 | Outcome | a task is solved if any of its attempts passes the grader |
 
@@ -58,3 +58,14 @@ run time, about 2 minutes per task at 4 concurrent requests. First answers were 
 tasks. Feedback and blind retry each solved 21 of 30, with no task solved by only one of them. The
 pilot is too small to change the effect size planned for. The dev split was also used to tune the
 prompt, so its pass rates should not be read as estimates.
+
+## Amendments
+
+**2026-12-28, about 05:30, before any task had a saved outcome.** The model server died partway
+through each of the first three blocks and the runner, which saved only finished tasks, kept nothing.
+
+* Every reply is now written to disk as it arrives, and a restarted run reuses it.
+* Concurrent requests: 8 changed to 1. `mlx-lm` does not batch requests that set a seed, so they were
+  always served one at a time; the earlier runs were serial too, whatever their `workers` setting.
+* The clock limit moves from 08:00 to 12:00 US Central on 2026-12-28, because the crashes used up
+  most of the first window. No outcome had been seen when this was changed.

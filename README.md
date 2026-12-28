@@ -66,7 +66,7 @@ make reproduce CONFIG=configs/qwen3.5-9b-4bit.json
 ```
 
 The 9B test run took about 2.5 hours on an M4 Max with 36 GB. Output goes to `results/reproduced/`.
-Requests are batched (4 at a time), so a rerun need not match the saved answers byte for byte. For
+A rerun need not match the saved answers byte for byte. For
 another OpenAI-compatible server, start it and run
 `python3 -m spicebench.run configs/<file>.json --url http://127.0.0.1:8090`.
 

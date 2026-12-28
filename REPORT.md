@@ -102,7 +102,7 @@ tasks (`results/*.yield.json`). At these tolerances and pass bands, yield does n
 
 ## Threats to validity
 - One capable model, one quantisation, one run per condition.
-- Batched serving is not bit-reproducible, so single tasks may flip between runs.
+- Reruns are not guaranteed to be bit-identical (prompt caching in the server), so single tasks may flip between runs.
 - Dev is small (30 tasks, three revisions compared), and its score overstated test by a wide margin.
 - Tasks are textbook circuits, so a pass shows recall and arithmetic more than design ability.
 - Targets come from short grids: only 66 of the 100 test requests are distinct.

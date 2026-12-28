@@ -5,6 +5,7 @@ import json
 import os
 import platform
 import subprocess
+import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -55,6 +56,37 @@ def solve(ask, task, attempts, prompt="reasoning-v5", modes=("feedback", "blind_
             history.append(attempt(ask, task, messages))
         histories[mode] = history
     return histories
+
+
+def cached(ask, path, config):
+    """Keep every reply on disk, so a crashed server costs only the request that was in flight."""
+    settings = [config.get(k) for k in ("model", "revision", "temperature", "seed", "max_tokens", "thinking")]
+    replies = {}
+    if os.path.exists(path):
+        with open(path) as f:
+            for line in f:
+                try:
+                    row = json.loads(line)
+                except json.JSONDecodeError:  # half-written when the run was killed
+                    continue
+                replies[row["key"]] = row["turn"]
+    lock = threading.Lock()
+
+    def answer(messages):
+        key = hashlib.sha256(json.dumps([settings, messages]).encode()).hexdigest()
+        if key not in replies:
+            began = time.time()
+            turn = ask(messages)
+            with lock:
+                os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+                with open(path, "a") as f:
+                    f.write("\n" + json.dumps({"key": key, "turn": turn}))
+                replies[key] = turn
+            print(f"  reply: {turn['completion_tokens']} tokens, {turn['finish_reason']}, "
+                  f"{time.time() - began:.0f}s", flush=True)
+        return dict(replies[key])
+
+    return answer
 
 
 def environment():
@@ -131,8 +163,7 @@ def main():
     out = {"model": config["name"], "split": config["split"], "config": config, "environment": environment(),
            "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest()[:12], "system_prompt": prompt}
 
-    def ask(messages):
-        return chat(a.url, a.server_model, messages, config)
+    ask = cached(lambda messages: chat(a.url, a.server_model, messages, config), path + ".replies.jsonl", config)
 
     def run_one(task):
         histories = solve(ask, task, config["attempts"], config["prompt"], config["modes"])

@@ -28,7 +28,7 @@ A stopped run resumes from its output file when the config matches.
 | `max_tokens` | 2000 | per answer |
 | `temperature`, `seed` | 0, 0 | sent to the server |
 | `thinking` | false | the model's native thinking mode |
-| `workers` | 1 | tasks in flight; batched serving may not be bit-identical to sequential |
+| `workers` | 1 | tasks in flight; `mlx-lm` serves seeded requests one at a time, so this does not add speed |
 
 ## Extension points
 | To add | Edit | Also |
