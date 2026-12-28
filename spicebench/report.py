@@ -8,7 +8,7 @@ from pathlib import Path
 from .check import check
 from .montecarlo import circuit_yield
 from .run import save
-from .tasks import dev_set, generate
+from .tasks import SPLITS
 
 MODES = ("feedback", "blind_retry")
 
@@ -29,6 +29,15 @@ def mcnemar(only_a, only_b):
     if not n:
         return 1.0
     return min(1.0, 2 * sum(comb(n, i) for i in range(min(only_a, only_b) + 1)) / 2 ** n)
+
+
+def paired_difference(only_a, only_b, n, z=1.959964):
+    """Difference of two paired proportions and its 95% interval (Bonett and Price, 2012)."""
+    if not n:
+        return 0.0, -1.0, 1.0
+    a, b = (only_a + 1) / (n + 2), (only_b + 1) / (n + 2)
+    half = z * sqrt((a + b - (a - b) ** 2) / (n + 2))
+    return (only_a - only_b) / n, max(-1.0, a - b - half), min(1.0, a - b + half)
 
 
 def category(turn):
@@ -120,6 +129,31 @@ def after_first_failure(results):
     return table(["Model", "First answer", "Solved later, feedback", "Solved later, blind"], rows)
 
 
+def paired(results):
+    """Feedback against blind retry on the shared first answer, overall and by how that answer failed.
+
+    The first row is the preregistered primary analysis of the confirm split; the others are secondary.
+    """
+    subsets = (("all tasks", lambda first: True),
+               ("first answer complete but wrong",
+                lambda first: not first["passed"] and first.get("finish_reason") != "length"),
+               ("first answer cut off",
+                lambda first: not first["passed"] and first.get("finish_reason") == "length"))
+    rows = []
+    for d in results:
+        blind = {r["task"]: r for r in d["blind_retry"]}
+        for label, keep in subsets:
+            pairs = [(r["history"][-1]["passed"], blind[r["task"]]["history"][-1]["passed"])
+                     for r in d["feedback"] if keep(r["history"][0])]
+            only_fb, only_blind = sum(a and not b for a, b in pairs), sum(b and not a for a, b in pairs)
+            diff, low, high = paired_difference(only_fb, only_blind, len(pairs))
+            rows.append([d["model"], label, len(pairs), f"{only_fb} / {only_blind}",
+                         f"{100 * diff:+.1f} ({100 * low:+.1f} to {100 * high:+.1f})",
+                         f"{mcnemar(only_fb, only_blind):.3g}"])
+    return table(["Model", "Tasks", "n", "Only feedback / only blind", "Feedback − blind, points (95%)",
+                  "McNemar p"], rows)
+
+
 def lenient(output):
     """Forgive two common format slips: a type letter before the name, and a space before the suffix."""
     output = re.sub(r"(?m)^(\s*)(?:[-*]\s+)?[RCLX]\s+(?=[RCLX]\w*\s)", r"\1", output)
@@ -203,7 +237,7 @@ def main():
     p.add_argument("--samples", type=int, default=100)
     a = p.parse_args()
     results = [json.loads(Path(f).read_text()) for f in a.files]
-    splits = {name: {t.id: t for t in make()} for name, make in (("test", generate), ("dev", dev_set))}
+    splits = {name: {t.id: t for t in make()} for name, make in SPLITS.items()}
     tasks = {d["model"]: splits[d.get("split", "test")] for d in results}
     if a.regrade:
         for f, d in zip(a.files, results):
@@ -213,7 +247,7 @@ def main():
         for name, mismatches in bad.items():
             print(f"{name}: {len(mismatches)} verdicts differ {mismatches[:5] if mismatches else ''}".rstrip())
         raise SystemExit(1 if any(bad.values()) else 0)
-    print(overall(results), distinct(results, tasks), failures(results), after_first_failure(results),
+    print(overall(results), paired(results), distinct(results, tasks), failures(results), after_first_failure(results),
           sensitivity(results, tasks), sep="\n\n")
     for d in results:
         print(f"\n### {d['model']}\n{by_family(d)}")

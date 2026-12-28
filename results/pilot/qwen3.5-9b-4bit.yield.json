@@ -1,0 +1,109 @@
+{
+ "pilot-qwen3.5-9b-4bit": {
+  "divider-0": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-1": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "divider-2": {
+   "kind": "divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-0": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-1": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "lowpass-2": {
+   "kind": "lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-0": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-1": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "highpass-2": {
+   "kind": "highpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-0": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-1": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "inverting-2": {
+   "kind": "inverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-0": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-1": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "noninverting-2": {
+   "kind": "noninverting",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-0": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-1": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "loaded-divider-2": {
+   "kind": "loaded_divider",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-0": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-1": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  },
+  "active-lowpass-2": {
+   "kind": "active_lowpass",
+   "model": 1.0,
+   "reference": 1.0
+  }
+ }
+}

@@ -11,10 +11,11 @@ from spicebench.export import SPLITS, dumps
 from spicebench.figure import FIGURES, svg
 from spicebench.montecarlo import circuit_yield, perturb
 from spicebench.netlist import NetlistError, parse, render, value
-from spicebench.report import category, lenient, mcnemar, wilson
+from spicebench.power import _critical, power
+from spicebench.report import category, lenient, mcnemar, paired_difference, wilson
 from spicebench.prompts import PROMPTS
 from spicebench.run import load_config, solve
-from spicebench.tasks import dev_set, generate
+from spicebench.tasks import confirm_set, dev_set, generate
 
 HAS_SPICE = shutil.which("ngspice") is not None
 
@@ -61,6 +62,14 @@ class Simulation(unittest.TestCase):
 class Dataset(unittest.TestCase):
     def test_dev_and_test_share_no_request(self):
         self.assertFalse({t.request for t in generate()} & {t.request for t in dev_set()})
+
+    def test_confirm_requests_are_new_distinct_and_balanced(self):
+        tasks = confirm_set()
+        requests = [t.request for t in tasks]
+        self.assertEqual(len(set(requests)), len(requests))
+        self.assertFalse(set(requests) & {t.request for t in generate() + dev_set()})
+        self.assertEqual(len({t.kind for t in tasks[:10]}), 10)
+        self.assertEqual(confirm_set(per_family=5), tasks[:50])
 
     def test_original_sixty_tasks_are_frozen(self):
         text = "".join(t.id + t.request + t.reference for t in generate()[:60])
@@ -124,6 +133,20 @@ class Statistics(unittest.TestCase):
         self.assertEqual(mcnemar(0, 0), 1.0)
         self.assertAlmostEqual(mcnemar(6, 0), 0.03125)
 
+    def test_power_matches_the_exact_test(self):
+        for m in range(1, 60):
+            brute = max((k for k in range(m // 2 + 1) if 2 * k < m and mcnemar(k, m - k) < 0.05), default=-1)
+            self.assertEqual(_critical(m, 0.05), brute, m)
+        self.assertLessEqual(power(200, 0.1, 0.1), 0.05)
+        self.assertLess(power(100, 0.15, 0.05), power(200, 0.15, 0.05))
+        self.assertGreater(power(200, 0.15, 0.05), 0.8)
+
+    def test_paired_difference(self):
+        diff, low, high = paired_difference(15, 5, 100)
+        self.assertAlmostEqual(diff, 0.10)
+        self.assertLess(low, diff)
+        self.assertGreater(high, diff)
+
     def test_truncation_is_its_own_failure(self):
         self.assertEqual(category({"message": "no component lines found", "finish_reason": "length"}),
                          "ran out of tokens")
@@ -143,6 +166,11 @@ class Grading(unittest.TestCase):
 
     def test_every_dev_reference_passes(self):
         for task in dev_set():
+            passed, message = check(task, task.reference)
+            self.assertTrue(passed, f"{task.id}: {message}")
+
+    def test_every_confirm_reference_passes(self):
+        for task in confirm_set():
             passed, message = check(task, task.reference)
             self.assertTrue(passed, f"{task.id}: {message}")
 

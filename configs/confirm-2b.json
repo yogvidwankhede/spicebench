@@ -1,0 +1,8 @@
+{
+  "name": "confirm-qwen3.5-2b-4bit",
+  "model": "mlx-community/Qwen3.5-2B-4bit",
+  "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+  "split": "confirm",
+  "max_tokens": 4000,
+  "workers": 8
+}
