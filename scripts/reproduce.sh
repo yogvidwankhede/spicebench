@@ -2,6 +2,7 @@
 # Run one experiment end to end: start a model server, ask, grade, re-grade the saved answers, report.
 #   scripts/reproduce.sh configs/qwen3.5-9b-4bit.json [out.json]
 # Needs ngspice and mlx-lm (Apple silicon). PYTHON and PORT can be overridden.
+# LIMIT=60 stops after 60 new tasks; run the same command again to continue.
 # To use another OpenAI-compatible server, start it yourself and run `python -m spicebench.run` with --url.
 set -eu
 cd "$(dirname "$0")/.."
@@ -29,6 +30,6 @@ until curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; do
     sleep 2
 done
 
-"$PYTHON" -m spicebench.run "$config" --url "http://127.0.0.1:$PORT" --out "$out"
+"$PYTHON" -m spicebench.run "$config" --url "http://127.0.0.1:$PORT" --out "$out" ${LIMIT:+--limit "$LIMIT"}
 "$PYTHON" -m spicebench.report "$out" --verify
 "$PYTHON" -m spicebench.report "$out" --yield-out "${out%.json}.yield.json"

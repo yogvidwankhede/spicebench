@@ -13,7 +13,7 @@ from importlib import metadata
 
 from .check import check
 from .prompts import PROMPTS, STRATEGIES
-from .tasks import dev_set, generate
+from .tasks import SPLITS
 
 DEFAULTS = {"name": None, "model": None, "revision": None, "split": "test", "prompt": "reasoning-v5",
             "modes": ["feedback", "blind_retry"], "attempts": 3, "max_tokens": 2000, "temperature": 0,
@@ -117,13 +117,14 @@ def main():
     p.add_argument("--url", default="http://127.0.0.1:8090")
     p.add_argument("--server-model", default="default_model", help="model field sent to the server")
     p.add_argument("--name")
-    p.add_argument("--split", choices=["test", "dev"])
+    p.add_argument("--split", choices=list(SPLITS))
     p.add_argument("--prompt", choices=sorted(PROMPTS))
     p.add_argument("--workers", type=int)
     p.add_argument("--out", help="default: results/<name>.json")
+    p.add_argument("--limit", type=int, help="stop after this many new tasks; run again to continue")
     a = p.parse_args()
     config = load_config(a.config, {k: getattr(a, k) for k in ("name", "split", "prompt", "workers")})
-    tasks = generate() if config["split"] == "test" else dev_set()
+    tasks = SPLITS[config["split"]]()
     path = a.out or f"results/{config['name']}.json"
     done = resume(path, config)
     prompt = PROMPTS[config["prompt"]]
@@ -143,7 +144,7 @@ def main():
         save(path, out)
 
     began = time.time()
-    todo = [t for t in tasks if t.id not in done]
+    todo = [t for t in tasks if t.id not in done][:a.limit]
     with ThreadPoolExecutor(config["workers"]) as pool:
         for future in as_completed([pool.submit(run_one, t) for t in todo]):
             task_id, rows = future.result()
@@ -156,7 +157,9 @@ def main():
     for mode in config["modes"]:
         first = sum(r["history"][0]["passed"] for r in out[mode])
         final = sum(r["history"][-1]["passed"] for r in out[mode])
-        print(f"{config['name']} {mode}: first {first}/{len(tasks)}, after retries {final}/{len(tasks)}")
+        print(f"{config['name']} {mode}: first {first}/{len(out[mode])}, after retries {final}/{len(out[mode])}")
+    if len(done) < len(tasks):
+        print(f"stopped at {len(done)}/{len(tasks)} tasks")
     print(f"wall time {time.time() - began:.0f}s")
 
 

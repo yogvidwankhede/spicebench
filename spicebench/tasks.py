@@ -1,7 +1,8 @@
 """Circuit design tasks: randomised targets, a reference solution and the spec that is measured.
 
-Two splits draw targets from disjoint grids, so no dev request is ever a test request. The dev split
-is for prompt work; the test split is for reported numbers.
+The splits draw targets from disjoint grids, so no request appears in two of them. The dev split is
+for prompt work, the test split for the headline numbers, and the confirm split for the preregistered
+feedback experiment (PREREGISTRATION.md).
 """
 import math
 import random
@@ -28,6 +29,24 @@ GRIDS = {
         "load": [2200, 6800],
         "active_gain": [3, 4, 8, 16],
     },
+}
+
+
+def _unused(key, values):
+    taken = set(GRIDS["test"][key]) | set(GRIDS["dev"][key])
+    return [v for v in values if v not in taken]
+
+
+GRIDS["confirm"] = {
+    "ratio": _unused("ratio", [x / 100 for x in range(12, 89)]),
+    "freq": _unused("freq", sorted({int(float(f"{100 * 1.07 ** k:.2g}")) for k in range(1, 85)})),
+    "inverting": _unused("inverting", range(2, 100)),
+    "noninverting": _unused("noninverting", range(2, 100)),
+    "rlc_freq": _unused("rlc_freq", [400, 600, 800, 900, 1100, 1200, 1300, 1600, 1800, 2200,
+                                     2500, 2800, 3500, 4000, 4500, 5500, 6000, 7500, 8000, 9000]),
+    "q": _unused("q", [6, 7, 9]),
+    "load": _unused("load", [3300, 5600, 8200]),
+    "active_gain": _unused("active_gain", [6, 7, 9, 11, 12, 14, 15, 18]),
 }
 
 
@@ -149,3 +168,19 @@ def generate(per_family=10, seed=11, split="test"):
 
 def dev_set(per_family=3):
     return generate(per_family=per_family, seed=99, split="dev")
+
+
+def confirm_set(per_family=40, seed=2026):
+    """Distinct requests only, one family after another, so every prefix is balanced across families."""
+    r = random.Random(seed)
+    tasks, seen = [], set()
+    for i in range(per_family):
+        for make in FAMILIES:
+            while (task := make(r, i, GRIDS["confirm"])).request in seen:
+                pass
+            seen.add(task.request)
+            tasks.append(task)
+    return tasks
+
+
+SPLITS = {"test": generate, "dev": dev_set, "confirm": confirm_set}

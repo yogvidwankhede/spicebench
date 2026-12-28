@@ -3,9 +3,7 @@ import json
 from dataclasses import asdict
 from pathlib import Path
 
-from .tasks import dev_set, generate
-
-SPLITS = {"test": generate, "dev": dev_set}
+from .tasks import SPLITS
 
 
 def dumps(tasks):
