@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spicebench"
+version = "0.1.0"
+description = "A benchmark that grades language-model analog circuit designs by simulating them in ngspice."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Yogvid Wankhede" }]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/yogvidwankhede/spicebench"
+
+[tool.setuptools]
+packages = ["spicebench"]
