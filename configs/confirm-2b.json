@@ -4,5 +4,5 @@
   "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
   "split": "confirm",
   "max_tokens": 4000,
-  "workers": 8
+  "workers": 1
 }

@@ -1,11 +1,14 @@
 import hashlib
 import json
+import os
 import random
 import shutil
+import tempfile
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree
 
+from spicebench import run
 from spicebench.check import check
 from spicebench.export import SPLITS, dumps
 from spicebench.figure import FIGURES, svg
@@ -200,6 +203,28 @@ class Grading(unittest.TestCase):
     def test_yield_ignores_design_rules_on_drawn_values(self):
         task = self.task("noninverting")
         self.assertEqual(circuit_yield(task, task.reference, samples=20), 1.0)
+
+
+
+class Cache(unittest.TestCase):
+    def test_replies_survive_a_restart(self):
+        calls = []
+
+        def ask(messages):
+            calls.append(messages)
+            return {"output": "x", "finish_reason": "stop", "completion_tokens": 1}
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = os.path.join(folder, "r.jsonl")
+            config = {"model": "m", "max_tokens": 10}
+            run.cached(ask, path, config)([{"role": "user", "content": "a"}])
+            with open(path, "a") as f:
+                f.write("\n{\"key\": ")  # killed mid-write
+            again = run.cached(ask, path, config)
+            self.assertEqual(again([{"role": "user", "content": "a"}])["output"], "x")
+            self.assertEqual(len(calls), 1)
+            run.cached(ask, path, {**config, "max_tokens": 20})([{"role": "user", "content": "a"}])
+            self.assertEqual(len(calls), 2)
 
 
 if __name__ == "__main__":
