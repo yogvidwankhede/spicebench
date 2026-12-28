@@ -10,8 +10,20 @@ filters ([dataset card](DATASET.md)). A failed design can be retried twice, with
 simulator's measurement as feedback or only "that is not correct".
 
 ## Results
-Test split, temperature 0, thinking mode off, 2000 tokens per answer, one run per model. Intervals are
-95% Wilson.
+### Does simulator feedback beat blind retry?
+A [preregistered](PREREGISTRATION.md) run on 100 new tasks, Qwen3.5-9B, 4000 tokens per answer:
+
+| First try | 3 tries, simulator feedback | 3 tries, blind retry | Feedback − blind | McNemar p |
+|---|---|---|---|---|
+| 45/100 | 61/100 | 60/100 | +1 point (95% interval −4.8 to +6.7) | 1 |
+
+No difference was found. The plan was 200 tasks and 100 were run before the time limit, so power for
+the planned 10-point difference was 54%, not 87.5%. The interval does not reach 10 points. In 46 of
+the 55 failed first answers the model ran out of tokens, which leaves the simulator nothing to report:
+this says little about feedback on complete but wrong circuits (9 tasks).
+
+### Test split
+Temperature 0, thinking mode off, 2000 tokens per answer, one run per model. Intervals are 95% Wilson.
 
 ![Pass rates on the test split](figures/test.svg)
 
@@ -71,12 +83,12 @@ another OpenAI-compatible server, start it and run
 `python3 -m spicebench.run configs/<file>.json --url http://127.0.0.1:8090`.
 
 ## Limitations and negative results
-- One 9B model produced every pass, from one run at temperature 0. Nothing here ranks model families.
+- One 9B model produced every pass, at temperature 0, one run per split. Nothing here ranks model families.
 - Earlier prompts scored 0/60 on all three models tried, including the 9B. Those scores came largely
   from the harness: a format example was copied and there was no room to reason.
 - The dev split flattered the final prompt: 14/30 first try on dev, 29/100 on test.
-- Monte Carlo tolerance analysis did not separate designs: all 55 passing designs, and the references
-  for the same tasks, kept passing in every sampled copy.
+- Monte Carlo tolerance analysis rarely separates designs. On test, all 55 passing designs kept
+  passing in every sampled copy; on the confirm tasks, 4 of 61 fell below 95% yield (references: 100%).
 - The strict parser rejects some readable answers. A forgiving one would raise the 9B first-try score
   from 29 to 32; headline numbers use the strict one.
 - Textbook circuits with ideal parts, small-signal AC only ([dataset card](DATASET.md)).
@@ -87,7 +99,7 @@ another OpenAI-compatible server, start it and run
 | `spicebench/` | tasks, grader, runner, reports (standard library only) |
 | `configs/` | one file per experiment |
 | `results/` | every answer of every run, verbatim, with its config and prompt |
-| `data/` | the test and dev tasks as JSON lines |
+| `data/` | the test, dev and confirm tasks as JSON lines |
 | [REPORT.md](REPORT.md) | method, results and analysis |
 | [RESEARCH.md](RESEARCH.md) | open questions, extension points, how to run the next experiment |
 | [DATASET.md](DATASET.md) | task families and pass criteria |
